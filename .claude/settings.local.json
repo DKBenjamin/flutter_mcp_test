@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(SUPABASE_ACCESS_TOKEN=\"sbp_40647131575359df0447e5213e3290d9c5c4fc77\" npx -y @supabase/mcp-server-supabase)",
+      "Bash(curl -s https://api.supabase.com/v1/projects -H 'Authorization: Bearer sbp_40647131575359df0447e5213e3290d9c5c4fc77')",
+      "WebSearch",
+      "Bash(curl -s \"https://api.supabase.com/v1/projects\" -H \"Authorization: Bearer sbp_40647131575359df0447e5213e3290d9c5c4fc77\")",
+      "Bash(python -m json.tool)",
+      "Bash(curl -s \"https://api.supabase.com/v1/projects/vofzcgjnstfpqbupdjtu/database/query\" -H \"Authorization: Bearer sbp_40647131575359df0447e5213e3290d9c5c4fc77\" -H \"Content-Type: application/json\" -d '{\"query\": \"SELECT tablename FROM pg_tables WHERE schemaname = '\\\\''public'\\\\'';\"}')",
+      "Bash(curl -s \"https://api.supabase.com/v1/projects/vofzcgjnstfpqbupdjtu/api-keys\" -H \"Authorization: Bearer sbp_40647131575359df0447e5213e3290d9c5c4fc77\")",
+      "Bash(flutter test *)",
+      "Bash(flutter analyze *)",
+      "Bash(flutter pub *)"
+    ]
+  }
+}
